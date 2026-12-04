@@ -14,7 +14,11 @@ let jumperTouchGrounding = true;
 if (jumperTouchGrounding) {
 
     console.log("jumper is grounded");
-    console.log("jumper can be jumping");}
+    console.log("jumper can be jumping");
+}
 else
 { console.log("player is not grounded");
     console.log("You cannot be jumping right now");}
+// I dont understand the difference between if and else seems to give same result??????????????
+//---------------
+
